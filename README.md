@@ -24,6 +24,15 @@ causes Save to fail so the external edit is preserved.
 copies the local file paths and editing instructions without copying contents
 or credentials.
 
+## Install on Arch Linux
+
+Choose either the [source package](https://aur.archlinux.org/packages/zcall-gui) or the [prebuilt package](https://aur.archlinux.org/packages/zcall-gui-bin):
+
+```sh
+yay -S zcall-gui-bin
+# To build from source instead: yay -S zcall-gui
+```
+
 ## Build and run
 
 ```sh
